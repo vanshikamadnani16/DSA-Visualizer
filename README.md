@@ -51,46 +51,30 @@ The project demonstrates sorting and searching algorithms with step-by-step visu
 ---
 
 ## Sample Output
-### Main Menu
-![Menu](screenshotsmenu.png)
+## 📸 Screenshots
 
----
+### Menu
+![Menu](screenshots/menu.png)
 
-###  User Choices
-![Choice 1](screenshotschoice1.png)  
-![Choice 3](screenshotschoice3.png)  
-![Choice 4](screenshotschoice4.png)
+### Choices
+![Choice 1](screenshots/choice1.png)
 
----
+### Sorting
+![Sort 1](screenshots/sort1.png)
+![Sort 2](screenshots/sort2.png)
+![Sort 3](screenshots/sort3.png)
 
-### Sorting Visualization Steps
-![Sort Step 1](screenshotssort1.png)  
-![Sort Step 2](screenshotssort2.png)  
-![Sort Step 3](screenshotssort3.png)
+### Search
+![Search](screenshots/search.png)
 
----
+### Utility
+![Utility](screenshots/utility.png)
 
-### Searching Operation
-![Search](screenshotssearch.png)
-
----
-
-### Utility Section
-![Utility](screenshotsutility.png)
-
----
-
-### Reset Function
-![Reset](screenshotsresetarray.png)
-
----
+### Reset
+![Reset](screenshots/reset.png)
 
 ### Final Output
-![Final Output](screenshotsfinal.png)
-
----
-
----
+![Final](screenshots/final.png)
 
 ## Concepts Used
 - Arrays & Vectors
