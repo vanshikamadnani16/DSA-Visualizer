@@ -52,41 +52,41 @@ The project demonstrates sorting and searching algorithms with step-by-step visu
 
 ## Sample Output
 ### Main Menu
-![Menu](screenshots/menu.png)
+![Menu](screenshotsmenu.png)
 
 ---
 
 ###  User Choices
-![Choice 1](screenshots/choice1.png)  
-![Choice 3](screenshots/choice3.png)  
-![Choice 4](screenshots/choice4.png)
+![Choice 1](screenshotschoice1.png)  
+![Choice 3](screenshotschoice3.png)  
+![Choice 4](screenshotschoice4.png)
 
 ---
 
 ### Sorting Visualization Steps
-![Sort Step 1](screenshots/sort1.png)  
-![Sort Step 2](screenshots/sort2.png)  
-![Sort Step 3](screenshots/sort3.png)
+![Sort Step 1](screenshotssort1.png)  
+![Sort Step 2](screenshotssort2.png)  
+![Sort Step 3](screenshotssort3.png)
 
 ---
 
 ### Searching Operation
-![Search](screenshots/search.png)
+![Search](screenshotssearch.png)
 
 ---
 
 ### Utility Section
-![Utility](screenshots/utility.png)
+![Utility](screenshotsutility.png)
 
 ---
 
 ### Reset Function
-![Reset](screenshots/resetarray.png)
+![Reset](screenshotsresetarray.png)
 
 ---
 
 ### Final Output
-![Final Output](screenshots/final.png)
+![Final Output](screenshotsfinal.png)
 
 ---
 
